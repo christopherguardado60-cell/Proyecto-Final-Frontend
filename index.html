@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoDrive | Catálogo de Autos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-content">
+            <div>
+                <h1>🚗 AutoDrive</h1>
+                <p class="subtitle">Catálogo de Autos - Desarrollo Frontend I</p>
+            </div>
+            <button id="favBtn" class="btn-fav">
+                ⭐ Favoritos <span id="favCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- BUSCADOR Y FILTROS -->
+        <section class="controls">
+            <input 
+                type="text" 
+                id="searchInput" 
+                placeholder="🔍 Buscar auto por nombre..." 
+                class="search-input"
+            >
+            <div class="filters" id="filters"></div>
+        </section>
+
+        <!-- CATÁLOGO -->
+        <section class="catalog-section">
+            <h2>Catálogo (<span id="carCount">0</span> autos)</h2>
+            <div id="carGrid" class="car-grid"></div>
+            <p id="emptyMessage" class="empty-message" style="display:none;">
+                🚫 No se encontraron autos con esos criterios.
+            </p>
+        </section>
+    </main>
+
+    <!-- MODAL DE DETALLE -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">✕</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- PANEL DE FAVORITOS -->
+    <aside id="favPanel" class="fav-panel">
+        <div class="fav-panel-header">
+            <h3>⭐ Mis Favoritos</h3>
+            <button id="closeFav" class="btn-close">✕</button>
+        </div>
+        <div id="favList" class="fav-list"></div>
+    </aside>
+    <div id="overlay" class="overlay"></div>
+
+    <footer class="footer">
+        <p>© 2026 AutoDrive - Proyecto Académico | Desarrollo Frontend I</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
